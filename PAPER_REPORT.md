@@ -1,6 +1,6 @@
 # Momentum Paper Trader — Reporte
 
-_Actualizado: 2026-11-29 (tick automático vía GitHub Actions)_
+_Actualizado: 2026-11-30 (tick automático vía GitHub Actions)_
 
 ## Estado actual
 
@@ -8,13 +8,14 @@ _Actualizado: 2026-11-29 (tick automático vía GitHub Actions)_
 - **Cash:** $93.80
 - **Posiciones abiertas:** cash
 - **Target del día:** cash
-- **Días corriendo:** 141 (desde 2026-07-12)
+- **Días corriendo:** 142 (desde 2026-07-12)
 - **Pegadas / pérdidas:** 6 / 19
 
 ## Historial de equity
 
 | Fecha | Equity | Posiciones | Target |
 |-------|--------|------------|--------|
+| 2026-11-30 | $93.80 | cash | cash |
 | 2026-11-29 | $93.80 | cash | cash |
 | 2026-11-28 | $93.80 | cash | cash |
 | 2026-11-27 | $93.80 | cash | cash |
