@@ -1,6 +1,6 @@
 # Momentum Long/Short (perpetuos) — Paper Trading
 
-_Fase 3 de PLAN_FUTUROS.md. Actualizado: 2026-12-19 (tick automático vía GitHub Actions). Pesos con signo (− = short), funding real, costos 0.05% por lado, palanca 1x._
+_Fase 3 de PLAN_FUTUROS.md. Actualizado: 2026-12-20 (tick automático vía GitHub Actions). Pesos con signo (− = short), funding real, costos 0.05% por lado, palanca 1x._
 
 > **Disciplina de decisión:** el pase a real se evalúa contra los criterios
 > pre-fijados de VALIDACION_LS.md tras 4-6 semanas de paper — NO contra cuál
@@ -8,12 +8,13 @@ _Fase 3 de PLAN_FUTUROS.md. Actualizado: 2026-12-19 (tick automático vía GitHu
 
 ## V4 + voltarget (candidata principal — pasó los criterios ex-ante)
 
-- **Equity:** $92.30 (-7.70% desde los $100 iniciales)
+- **Equity:** $92.72 (-7.28% desde los $100 iniciales)
 - **Posiciones:** BTC -0.15, ETH -0.17
-- **Días corriendo:** 156 (desde 2026-07-17)
+- **Días corriendo:** 157 (desde 2026-07-17)
 
 | Fecha | Equity | Posiciones |
 |-------|--------|------------|
+| 2026-12-20 | $92.72 | BTC -0.15, ETH -0.17 |
 | 2026-12-19 | $92.30 | BTC -0.15, ETH -0.17 |
 | 2026-12-18 | $93.22 | BTC -0.15, ETH -0.17 |
 | 2026-12-17 | $94.38 | BTC -0.15, ETH -0.17 |
@@ -43,16 +44,16 @@ _Fase 3 de PLAN_FUTUROS.md. Actualizado: 2026-12-19 (tick automático vía GitHu
 | 2026-11-23 | $85.94 | BTC -0.25, ETH -0.19 |
 | 2026-11-22 | $85.80 | BTC -0.25, ETH -0.21 |
 | 2026-11-21 | $86.61 | BTC -0.25, ETH -0.21 |
-| 2026-11-20 | $87.82 | BTC -0.25, ETH -0.21 |
 
 ## V4 + ensemble (experimento secundario — falló criterio (c))
 
-- **Equity:** $71.26 (-28.74% desde los $100 iniciales)
+- **Equity:** $71.76 (-28.24% desde los $100 iniciales)
 - **Posiciones:** BTC -0.25, ETH -0.25
-- **Días corriendo:** 156 (desde 2026-07-17)
+- **Días corriendo:** 157 (desde 2026-07-17)
 
 | Fecha | Equity | Posiciones |
 |-------|--------|------------|
+| 2026-12-20 | $71.76 | BTC -0.25, ETH -0.25 |
 | 2026-12-19 | $71.26 | BTC -0.25, ETH -0.25 |
 | 2026-12-18 | $72.36 | BTC -0.25, ETH -0.25 |
 | 2026-12-17 | $73.73 | BTC -0.25, ETH -0.25 |
@@ -82,7 +83,6 @@ _Fase 3 de PLAN_FUTUROS.md. Actualizado: 2026-12-19 (tick automático vía GitHu
 | 2026-11-23 | $66.38 | BTC -0.25, ETH -0.25 |
 | 2026-11-22 | $66.25 | BTC -0.25, ETH -0.25 |
 | 2026-11-21 | $66.92 | BTC -0.25, ETH -0.25 |
-| 2026-11-20 | $67.95 | BTC -0.25, ETH -0.25 |
 
 ## Regla vigente
 
